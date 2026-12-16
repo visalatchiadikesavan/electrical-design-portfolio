@@ -27,7 +27,22 @@
 - Earth electrode resistance: 10 ohm or less
 - Voltage THD: under 8% (design goal under 5%)
 
-## 4. Decisions made
+- ## 4. Decisions made
 - EV chargers are added on top of the building load, not included in it
 - EV chargers reduced from 4 to 3 to keep the 250 kVA transformer
 - EV load management is included as protection against overload
+
+- ## 5. Assumptions
+- The building is fictional and is not based on any real project
+- Opening hours: weekdays, about 08:00 to 18:00
+- Ambient temperature for cable sizing: 30 degrees C
+- Transformer type: dry-type cast resin, installed in the ground-floor technical room (no oil, lower fire risk)
+- Cables are sized from the demand current in the load list
+- Rooftop PV: about 50 kWp, connected to the main LV switchboard
+- Power factor of the building is 0.95 or better
+- Grid connection follows ESO technical requirements
+
+## 6. Standards used for checks
+- Cable sizing and protection: IEC / LST HD 60364
+- Lighting levels: LST EN 12464-1
+- Voltage quality: EN 50160
