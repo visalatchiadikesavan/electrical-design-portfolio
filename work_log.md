@@ -8,4 +8,4 @@
 | 1 | EV chargers | Done | Reduced from 4 to 3 (66 kW) to fit the transformer |
 | 1 | Transformer check | Done | 227.6 kVA, 91% loaded |
 | 1 | Design basis | Done | Supply, standards, targets, assumptions |
-| 2 | Single line diagrams | Not started | |
+| 2 | Single line diagrams |  started | main chain | done
